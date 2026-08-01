@@ -1,0 +1,572 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Idowu Oluwadamilare Samuel | Frontend Developer & CS Graduate</title>
+  <meta name="description" content="Personal portfolio of Idowu Oluwadamilare Samuel – Frontend Developer, CS Graduate from Babcock University, Co-founder of Vitalia AI Health App." />
+  <meta name="keywords" content="Idowu Oluwadamilare Samuel, Frontend Developer, React Developer, Web Developer Nigeria, Babcock University" />
+  <meta property="og:title" content="Idowu Oluwadamilare Samuel | Frontend Developer" />
+  <meta property="og:description" content="CS Graduate | Frontend Developer | Co-founder of Vitalia AI Health App" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">IOS<span>.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="assets/images/cv.png" download class="btn-hire" id="downloadCvBtn">Download CV</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section id="home" class="hero">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+    <div class="hero-container">
+      <div class="hero-content" id="heroContent">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          Available for Opportunities
+        </div>
+        <h1 class="hero-title">
+          Hi, I'm <span class="name-highlight">Idowu</span><br />
+          Oluwadamilare<br />
+          <em class="hero-sub">Samuel</em>
+        </h1>
+        <p class="hero-tagline">Frontend Developer · CS Graduate · Startup Co-Founder</p>
+        <p class="hero-desc">
+          Innovative and driven Computer Science graduate with a strong foundation in frontend web development.
+          I build fast, beautiful, and accessible digital experiences — and I'm passionate about using technology to solve real-world problems.
+        </p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn-primary" id="viewWorkBtn">View My Work</a>
+          <a href="#contact" class="btn-secondary" id="contactBtn">Let's Talk</a>
+        </div>
+        <!-- Social Links Placeholder -->
+        <div class="hero-socials">
+          <p class="socials-label">Find me on</p>
+          <div class="social-icons">
+            <a href="https://ng.linkedin.com/in/idowu-oluwadamilare-941a11397" target="_blank" rel="noopener" class="social-icon" id="linkedinLink" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </a>
+            <a href="https://github.com/damidacurator" target="_blank" rel="noopener" class="social-icon" id="githubLink" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+            </a>
+            <!-- Twitter/X placeholder -->
+            <a href="#" class="social-icon social-placeholder" id="twitterLink" aria-label="Twitter/X — Add your handle">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.747l7.73-8.835L1.254 2.25H8.08l4.259 5.629L18.244 2.25zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+            <!-- Instagram placeholder -->
+            <a href="https://www.instagram.com/damithecurator" target="_blank" rel="noopener" class="social-icon" id="instagramLink" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+            </a>
+            <!-- WhatsApp -->
+            <a href="https://wa.me/2348189837455" target="_blank" rel="noopener" class="social-icon" id="whatsappLink" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image-wrap" id="heroImage">
+        <div class="hero-img-ring"></div>
+        <div class="hero-img-container">
+          <img src="assets/images/photo1.png" alt="Idowu Oluwadamilare Samuel — Graduation Photo" class="hero-img" />
+        </div>
+        <div class="hero-img-badge">
+          <span>🎓</span>
+          <div>
+            <strong>B.Sc. CS</strong>
+            <small>Babcock University</small>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator" id="scrollIndicator">
+      <div class="scroll-dot"></div>
+      <span>Scroll to explore</span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT SECTION ===== -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Get to Know Me</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-images">
+          <div class="about-img-main">
+            <img src="assets/images/photo3.png" alt="Idowu Oluwadamilare Samuel in traditional attire" />
+          </div>
+          <div class="about-img-secondary">
+            <img src="assets/images/photo2.png" alt="Idowu Oluwadamilare Samuel at cultural event" />
+          </div>
+          <div class="about-img-accent">
+            <img src="assets/images/photo4.jpg" alt="Idowu Oluwadamilare Samuel at a tech summit" />
+          </div>
+          <div class="about-stat-card">
+            <span class="stat-number">3+</span>
+            <span class="stat-label">Projects Shipped</span>
+          </div>
+        </div>
+        <div class="about-content">
+          <h3 class="about-heading">A Developer with Purpose & Personality</h3>
+          <p class="about-text">
+            I'm <strong>Idowu Oluwadamilare Samuel</strong> — a Computer Science graduate (Second Class Upper Division) from <strong>Babcock University</strong>, 
+            passionate about creating digital solutions that are both beautiful and impactful.
+          </p>
+          <p class="about-text">
+            From co-founding <strong>Vitalia</strong>, an AI diagnostic healthcare app, to leading web development projects across Nigeria, 
+            I bring a blend of technical skill, creative thinking, and leadership to every project I touch.
+          </p>
+          <p class="about-text">
+            Beyond code, I'm a photographer, a cultural enthusiast deeply proud of my Yoruba heritage, 
+            and a community leader who founded the <em>Final Year Flow Group</em> at Babcock University.
+          </p>
+          <div class="about-highlights">
+            <div class="highlight-item">
+              <span class="highlight-icon">🏫</span>
+              <div>
+                <strong>Babcock University</strong>
+                <small>B.Sc. Computer Science — 2nd Class Upper</small>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🚀</span>
+              <div>
+                <strong>Startup Co-Founder</strong>
+                <small>Vitalia — AI Digital Health Platform</small>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">🏆</span>
+              <div>
+                <strong>Hackathon Participant</strong>
+                <small>Harvard Health Systems Lab, BIV, BTW</small>
+              </div>
+            </div>
+            <div class="highlight-item">
+              <span class="highlight-icon">📸</span>
+              <div>
+                <strong>Creative & Multi-talented</strong>
+                <small>Photographer, Graphic Designer, Cybersecurity Learner</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS SECTION ===== -->
+  <section id="skills" class="skills">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I Bring</span>
+        <h2 class="section-title">Skills & Expertise</h2>
+      </div>
+      <div class="skills-grid">
+
+        <div class="skill-category" id="skillFrontend">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">💻</span>
+            <h3>Frontend Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag skill-tag--primary">HTML5</span>
+            <span class="skill-tag skill-tag--primary">CSS3</span>
+            <span class="skill-tag skill-tag--primary">JavaScript</span>
+            <span class="skill-tag skill-tag--primary">React</span>
+            <span class="skill-tag skill-tag--secondary">UI/UX Implementation</span>
+            <span class="skill-tag skill-tag--secondary">Responsive Design</span>
+            <span class="skill-tag skill-tag--secondary">Web App Maintenance</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skillBackend">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">⚙️</span>
+            <h3>Backend & Databases</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag skill-tag--primary">PHP</span>
+            <span class="skill-tag skill-tag--primary">MySQL</span>
+            <span class="skill-tag skill-tag--primary">Supabase</span>
+            <span class="skill-tag skill-tag--secondary">XAMPP</span>
+            <span class="skill-tag skill-tag--secondary">RESTful APIs</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skillTools">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🛠️</span>
+            <h3>Tools & Productivity</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag skill-tag--primary">Git & GitHub</span>
+            <span class="skill-tag skill-tag--primary">Google Workspace</span>
+            <span class="skill-tag skill-tag--secondary">Microsoft Office Suite</span>
+            <span class="skill-tag skill-tag--secondary">Technical Documentation</span>
+            <span class="skill-tag skill-tag--secondary">Data Analysis</span>
+          </div>
+        </div>
+
+        <div class="skill-category" id="skillCreative">
+          <div class="skill-cat-header">
+            <span class="skill-cat-icon">🎨</span>
+            <h3>Creative & Other</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag skill-tag--primary">Graphic Design</span>
+            <span class="skill-tag skill-tag--primary">Photography</span>
+            <span class="skill-tag skill-tag--secondary">Cybersecurity (Beginner)</span>
+            <span class="skill-tag skill-tag--secondary">Flyers & Marketing</span>
+            <span class="skill-tag skill-tag--secondary">Data Reporting</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS SECTION ===== -->
+  <section id="projects" class="projects">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">What I've Built</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="projects-grid">
+
+        <div class="project-card project-card--featured" id="projectVitalia">
+          <div class="project-card-glow"></div>
+          <div class="project-badge">Co-Founder</div>
+          <div class="project-icon">🏥</div>
+          <h3 class="project-title">Vitalia — AI Health Diagnostics</h3>
+          <p class="project-desc">
+            Co-founded and built the frontend of an AI diagnostic app designed to provide innovative digital healthcare solutions across Africa.
+            Built with React, HTML5, CSS, and Supabase for robust backend database management.
+          </p>
+          <div class="project-tags">
+            <span>React</span><span>HTML5</span><span>CSS</span><span>Supabase</span><span>AI</span>
+          </div>
+          <div class="project-links">
+            <span class="project-link-note">🔒 Private — In Development</span>
+          </div>
+        </div>
+
+        <div class="project-card" id="projectDRS">
+          <div class="project-badge project-badge--teal">Lead Developer</div>
+          <div class="project-icon">📋</div>
+          <h3 class="project-title">DRS-BUTH — Digital Record System</h3>
+          <p class="project-desc">
+            Designed and deployed a comprehensive digital record-keeping system for managing and streamlining appointment bookings.
+            Actively polished and maintained the website for continuous operational functionality.
+          </p>
+          <div class="project-tags">
+            <span>Frontend</span><span>Record Management</span><span>UX Design</span>
+          </div>
+          <div class="project-links">
+            <a href="https://drs-buth.netlify.app/" target="_blank" rel="noopener" class="project-link" id="drsButhLink">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              Live Site
+            </a>
+          </div>
+        </div>
+
+        <div class="project-card" id="projectEllas">
+          <div class="project-badge project-badge--rose">Frontend Dev</div>
+          <div class="project-icon">🌸</div>
+          <h3 class="project-title">Ella's Scent — E-Commerce Store</h3>
+          <p class="project-desc">
+            Built a dynamic e-commerce interface for a fragrance brand featuring a custom navigation bar, hero section, 
+            and dynamic scroll price calculations. Regularly polished the platform for reliable transactions.
+          </p>
+          <div class="project-tags">
+            <span>E-Commerce</span><span>JavaScript</span><span>CSS</span><span>UX</span>
+          </div>
+          <div class="project-links">
+            <span class="project-link-note">🔒 Client Project</span>
+          </div>
+        </div>
+
+        <div class="project-card" id="projectSparkling">
+          <div class="project-badge project-badge--amber">Lead Web Dev</div>
+          <div class="project-icon">✨</div>
+          <h3 class="project-title">Sparkling Events — Catering Brand</h3>
+          <p class="project-desc">
+            Designed and configured a high-end, custom web layout for a catering business, establishing a strong digital brand identity.
+            Consistently maintained the live website with ongoing technical updates and frontend optimizations.
+          </p>
+          <div class="project-tags">
+            <span>Brand Design</span><span>Frontend</span><span>SEO</span>
+          </div>
+          <div class="project-links">
+            <a href="https://sparkling-events.netlify.app/" target="_blank" rel="noopener" class="project-link" id="sparklingLink">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+              Live Site
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE SECTION ===== -->
+  <section id="experience" class="experience">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">My Journey</span>
+        <h2 class="section-title">Experience & Education</h2>
+      </div>
+      <div class="timeline-wrap">
+
+        <div class="timeline-column">
+          <h3 class="timeline-col-title">
+            <span>💼</span> Work Experience
+          </h3>
+
+          <div class="timeline-item" id="expSparkling">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">March 2026 – Present</span>
+              <h4>Lead Web Developer</h4>
+              <h5>Sparkling Events</h5>
+              <ul>
+                <li>Designed and configured a custom web layout for a catering business, establishing a strong digital brand identity.</li>
+                <li>Consistently maintained the live website, overseeing ongoing technical updates and frontend optimizations.</li>
+              </ul>
+              <a href="https://sparkling-events.netlify.app/" target="_blank" class="timeline-link">sparkling-events.netlify.app ↗</a>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="expCashtokens">
+            <div class="timeline-dot"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">January 2025 – June 2025</span>
+              <h4>Web Development Intern</h4>
+              <h5>Cashtokens Africa</h5>
+              <ul>
+                <li>Learned essential web development technologies including HTML, CSS, and JavaScript.</li>
+                <li>Shadowed the Lead Frontend Software Developer, successfully delivering on technical assignments to support corporate goals.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-column">
+          <h3 class="timeline-col-title">
+            <span>🎓</span> Education & Achievements
+          </h3>
+
+          <div class="timeline-item" id="eduBabcock">
+            <div class="timeline-dot timeline-dot--gold"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">Graduated July 2026</span>
+              <h4>B.Sc. Computer Science (Technology)</h4>
+              <h5>Babcock University, Ilishan-Remo, Ogun State</h5>
+              <p class="timeline-grade">Second Class (Upper Division)</p>
+              <p>Relevant Coursework: Data Structures & Algorithms, Web Development, Networking</p>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="achieveHackathons">
+            <div class="timeline-dot timeline-dot--amber"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">2024 – 2026</span>
+              <h4>Hackathons & Competitions</h4>
+              <h5>Multiple Platforms</h5>
+              <ul>
+                <li>Harvard Health Systems Innovation Lab</li>
+                <li>Babcock Innovation Ventures (BIV)</li>
+                <li>Babcock Tech Week (BTW)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="timeline-item" id="achieveCerts">
+            <div class="timeline-dot timeline-dot--teal"></div>
+            <div class="timeline-content">
+              <span class="timeline-date">June 2024</span>
+              <h4>Certifications</h4>
+              <h5>Multiple Institutions</h5>
+              <ul>
+                <li>W3Schools Web Development Certificate</li>
+                <li>Beginner Cybersecurity Dev Certificate</li>
+                <li>Linar Coding School, Lagos</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LEADERSHIP SECTION ===== -->
+  <section id="leadership" class="leadership">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Beyond Code</span>
+        <h2 class="section-title">Leadership & Community</h2>
+      </div>
+      <div class="leadership-grid">
+        <div class="leadership-card" id="leaderFlowGroup">
+          <span class="leadership-icon">👥</span>
+          <h3>Founder & President</h3>
+          <h4>Final Year Flow Group</h4>
+          <p>Babcock University · July 2025 – July 2026</p>
+          <p>Founded and led a peer support and accountability group to foster collaborative success among final-year students.</p>
+        </div>
+        <div class="leadership-card" id="leaderProjectLeader">
+          <span class="leadership-icon">📊</span>
+          <h3>Project Leader</h3>
+          <h4>Academic Class Projects</h4>
+          <p>Babcock University</p>
+          <p>Directed and managed various academic class projects, ensuring collaborative success and timely delivery among peers.</p>
+        </div>
+        <div class="leadership-card" id="leaderChurch">
+          <span class="leadership-icon">⛪</span>
+          <h3>Usher</h3>
+          <h4>Babcock University Church</h4>
+          <p>February 2024 – July 2026</p>
+          <p>Served as an usher, demonstrating discipline, reliability, and a heart for community service.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT SECTION ===== -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Let's Work Together</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-desc">I'm open to frontend roles, freelance projects, and startup collaborations. Don't hesitate to reach out!</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item" id="contactEmail">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <a href="mailto:idowusamuel065@gmail.com">idowusamuel065@gmail.com</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contactPhone">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.1 2.2 2 2 0 012.1 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 14.92v2z"/></svg>
+            </div>
+            <div>
+              <h4>Phone / WhatsApp</h4>
+              <a href="tel:+2348189837455">+234 818 983 7455</a>
+            </div>
+          </div>
+          <div class="contact-item" id="contactLinkedin">
+            <div class="contact-item-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            </div>
+            <div>
+              <h4>LinkedIn</h4>
+              <a href="https://ng.linkedin.com/in/idowu-oluwadamilare-941a11397" target="_blank">Connect with me</a>
+            </div>
+          </div>
+          <!-- Social Placeholder Card -->
+          <div class="contact-socials-placeholder" id="socialPlaceholder">
+            <h4>🔗 More Social Links</h4>
+            <p>Update these links to your handles:</p>
+            <div class="placeholder-links">
+              <span class="placeholder-tag">Twitter/X — @yourhandle</span>
+              <span class="placeholder-tag">YouTube — @yourchannel</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap">
+          <form class="contact-form" id="contactForm" onsubmit="handleFormSubmit(event)">
+            <div class="form-group">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="name" placeholder="e.g. Jane Smith" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Your Email</label>
+              <input type="email" id="senderEmail" name="email" placeholder="jane@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="messageSubject">Subject</label>
+              <input type="text" id="messageSubject" name="subject" placeholder="Job Opportunity / Project Inquiry" required />
+            </div>
+            <div class="form-group">
+              <label for="messageBody">Message</label>
+              <textarea id="messageBody" name="message" rows="5" placeholder="Tell me about the opportunity or project..." required></textarea>
+            </div>
+            <button type="submit" class="btn-primary btn-full" id="submitBtn">
+              <span id="btnText">Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" id="btnIcon"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+            <p class="form-success" id="formSuccess" style="display:none;">✅ Message sent! I'll get back to you soon.</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#home" class="footer-logo">IOS<span>.</span></a>
+          <p>Idowu Oluwadamilare Samuel<br/>Frontend Developer · CS Graduate</p>
+        </div>
+        <div class="footer-links">
+          <h5>Quick Links</h5>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#experience">Experience</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social">
+          <h5>Connect</h5>
+          <div class="footer-social-row">
+            <a href="https://ng.linkedin.com/in/idowu-oluwadamilare-941a11397" target="_blank" class="footer-social-link" aria-label="LinkedIn">LinkedIn</a>
+            <a href="https://github.com/damidacurator" target="_blank" class="footer-social-link" aria-label="GitHub">GitHub</a>
+            <a href="https://wa.me/2348189837455" target="_blank" class="footer-social-link" aria-label="WhatsApp">WhatsApp</a>
+            <a href="#" class="footer-social-link social-todo" aria-label="Twitter">Twitter/X ✏️</a>
+            <a href="https://www.instagram.com/damithecurator" target="_blank" class="footer-social-link" aria-label="Instagram">Instagram</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Idowu Oluwadamilare Samuel. Built with ❤️ and passion.</p>
+        <p class="footer-credit">Designed to impress · Ready to deploy</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1016,6 +1016,17 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   font-size: 0.9rem;
   font-weight: 600;
 }
+.form-error {
+  text-align: center;
+  margin-top: 1rem;
+  color: #f87171;
+  font-size: 0.85rem;
+  font-weight: 600;
+  background: rgba(248,113,113,0.08);
+  border: 1px solid rgba(248,113,113,0.2);
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-sm);
+}
 
 /* ============================================================
    FOOTER

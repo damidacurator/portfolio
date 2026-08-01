@@ -92,24 +92,60 @@ const sectionObserver = new IntersectionObserver((entries) => {
 
 sections.forEach(s => sectionObserver.observe(s));
 
-// ── CONTACT FORM ──
-function handleFormSubmit(e) {
-  e.preventDefault();
-  const btn     = document.getElementById('submitBtn');
-  const btnText = document.getElementById('btnText');
-  const success = document.getElementById('formSuccess');
+// ── CONTACT FORM → EMAIL via Formspree ──
+// ✅ SETUP: Replace 'YOUR_FORM_ID' below with your Formspree form ID
+// Steps: 1. Go to https://formspree.io  2. Sign up FREE with idowusamuel065@gmail.com
+//         3. Create a new form  4. Copy the ID (e.g. xpwzqabc)  5. Paste it below
+const FORMSPREE_ID = 'YOUR_FORM_ID'; // 👈 Replace this
 
-  // Simulate sending
+async function handleFormSubmit(e) {
+  e.preventDefault();
+  const btn      = document.getElementById('submitBtn');
+  const btnText  = document.getElementById('btnText');
+  const btnIcon  = document.getElementById('btnIcon');
+  const success  = document.getElementById('formSuccess');
+  const errMsg   = document.getElementById('formError');
+  const form     = document.getElementById('contactForm');
+
+  // Guard: if ID not yet set, show helpful message
+  if (FORMSPREE_ID === 'YOUR_FORM_ID') {
+    if (errMsg) errMsg.style.display = 'block';
+    alert('📧 Form not yet connected!\n\n1. Go to formspree.io\n2. Sign up with idowusamuel065@gmail.com\n3. Create a form & copy the ID\n4. Paste it into script.js where it says YOUR_FORM_ID');
+    return;
+  }
+
   btn.disabled = true;
   btnText.textContent = 'Sending…';
 
-  setTimeout(() => {
-    btn.disabled = false;
+  const data = new FormData(form);
+
+  try {
+    const res = await fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+      method: 'POST',
+      body: data,
+      headers: { 'Accept': 'application/json' }
+    });
+
+    if (res.ok) {
+      // ✅ Success — email sent to idowusamuel065@gmail.com
+      btnText.textContent = 'Sent!';
+      success.style.display = 'block';
+      if (errMsg) errMsg.style.display = 'none';
+      form.reset();
+      setTimeout(() => {
+        success.style.display = 'none';
+        btnText.textContent = 'Send Message';
+        btn.disabled = false;
+      }, 5000);
+    } else {
+      throw new Error('Server error');
+    }
+  } catch (err) {
     btnText.textContent = 'Send Message';
-    success.style.display = 'block';
-    document.getElementById('contactForm').reset();
-    setTimeout(() => { success.style.display = 'none'; }, 5000);
-  }, 1500);
+    btn.disabled = false;
+    if (errMsg) errMsg.style.display = 'block';
+    setTimeout(() => { if (errMsg) errMsg.style.display = 'none'; }, 5000);
+  }
 }
 
 // ── SMOOTH HIDE SCROLL INDICATOR ──

@@ -96,7 +96,7 @@ sections.forEach(s => sectionObserver.observe(s));
 // ✅ SETUP: Replace 'YOUR_FORM_ID' below with your Formspree form ID
 // Steps: 1. Go to https://formspree.io  2. Sign up FREE with idowusamuel065@gmail.com
 //         3. Create a new form  4. Copy the ID (e.g. xpwzqabc)  5. Paste it below
-const FORMSPREE_ID = 'YOUR_FORM_ID'; // 👈 Replace this
+const FORMSPREE_ID = 'xqervgzr'; // ✅ Connected to idowusamuel065@gmail.com
 
 async function handleFormSubmit(e) {
   e.preventDefault();

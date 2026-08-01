@@ -1115,8 +1115,8 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   .hero-desc, .hero-cta { margin-left: auto; margin-right: auto; }
   .hero-cta { justify-content: center; }
   .hero-socials { display: flex; flex-direction: column; align-items: center; }
-  .about-grid { grid-template-columns: 1fr; }
-  .about-images { height: 350px; max-width: 500px; margin: 0 auto; }
+  .about-grid { grid-template-columns: 1fr; gap: 3rem; }
+  .about-images { height: 420px; max-width: 540px; margin: 0 auto; width: 100%; }
   .skills-grid { grid-template-columns: 1fr; }
   .projects-grid { grid-template-columns: 1fr; }
   .project-card--featured { grid-column: span 1; }
@@ -1143,7 +1143,52 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   .hero-img-container { width: 280px; height: 280px; }
   .hero-img-ring { width: 320px; height: 320px; }
   .hero-img-badge { left: 0; }
-  .about-images { height: 280px; }
+  
+  /* Mobile 3-Photo Grid */
+  .about-images {
+    height: auto;
+    max-width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+  }
+  .about-img-main {
+    position: static;
+    grid-column: span 2;
+    width: 100%;
+    height: 240px;
+    border-radius: var(--radius-md);
+  }
+  .about-img-secondary {
+    position: static;
+    grid-column: span 1;
+    width: 100%;
+    height: 160px;
+    border-radius: var(--radius-md);
+  }
+  .about-img-accent {
+    position: static;
+    grid-column: span 1;
+    width: 100%;
+    height: 160px;
+    border-radius: var(--radius-md);
+  }
+  .about-img-main img,
+  .about-img-secondary img,
+  .about-img-accent img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .about-stat-card {
+    position: static;
+    grid-column: span 2;
+    margin-top: 0.25rem;
+    animation: none;
+    transform: none;
+  }
+
   .leadership-grid { grid-template-columns: 1fr; }
   .footer-top { grid-template-columns: 1fr; gap: 2rem; }
   .footer-bottom { flex-direction: column; text-align: center; }
@@ -1154,4 +1199,6 @@ button { font-family: inherit; cursor: pointer; border: none; background: none; 
   .hero-img-ring { width: 260px; height: 260px; }
   .hero-img-badge { display: none; }
   .contact-form-wrap { padding: 1.5rem; }
+  .about-img-main { height: 200px; }
+  .about-img-secondary, .about-img-accent { height: 130px; }
 }

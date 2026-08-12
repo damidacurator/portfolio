@@ -52,7 +52,7 @@ portfolio/
         ├── photo2.png  # About — Cultural event
         ├── photo3.png  # About — Traditional attire
         ├── photo4.jpg  # About — Tech summit
-        └── cv.png      # Downloadable CV
+        └── Idowu_Oluwadamilare_Samuel_CV.pdf  # Downloadable PDF CV
 ```
 
 ---

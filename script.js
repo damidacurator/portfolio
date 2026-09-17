@@ -46,7 +46,8 @@ navLinks.querySelectorAll('.nav-link').forEach(link => {
 const revealEls = document.querySelectorAll(
   '.section-header, .about-images, .about-content, .skill-category, ' +
   '.project-card, .timeline-item, .leadership-card, .contact-item, ' +
-  '.contact-socials-placeholder, .contact-form-wrap, .highlight-item'
+  '.contact-socials-placeholder, .contact-form-wrap, .highlight-item, ' +
+  '.design-card, .photo-card'
 );
 
 revealEls.forEach((el, i) => {
